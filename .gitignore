@@ -4,7 +4,6 @@ __pycache__
 .coverage
 
 # Virtual Environments / build
-/.env
 /.venv
 /bin/
 /include/
@@ -53,3 +52,4 @@ node_modules
 
 # Docker artifacts
 /bugsink*tar
+config.bat
